@@ -4,7 +4,7 @@ def show():
     st.set_page_config(page_title="Beranda", layout="wide", page_icon="C:assets\\image\\RLX_Favicon.png")
 
     #Tempat banner ReLearnX
-    st.image("C:assets\\image\\ReLearnX_banner.png", use_container_width=True)
+    st.image("assets\image\ReLearnX_banner.png", use_container_width=True)
 
     col1, col2 = st.columns([3,2])
     with col1:   
@@ -41,7 +41,7 @@ def show():
         
     with col2:
         st.markdown("<br><br><br>", unsafe_allow_html=True)
-        st.image("C:assets\\image\\home_gambar.jpg", use_container_width=True)
+        st.image("assets\image\home_gambar.jpg", use_container_width=True)
         #<a href="https://id.lovepik.com/images/illustration-1037464.html">Knowledge  by Lovepik.com</a>
        
     st.markdown("""
@@ -70,7 +70,7 @@ def show():
         col5, col6 = st.columns([2,2])
         
         with col5:
-            st.image("C:assets\\image\\physics_gambar.png", use_container_width=True)
+            st.image("assets\image\physics_gambar.png", use_container_width=True)
         with col6:
             st.markdown("<br><br><br><br>", unsafe_allow_html=True)
             if st.button("🔬 Masuk ke Fisika", key="btn_fisika"):
@@ -89,7 +89,7 @@ def show():
         col5, col6 = st.columns([2,2])
         
         with col5:
-            st.image("C:assets\\image\\math_gambar.png", use_container_width=True)
+            st.image("assets\image\math_gambar.png", use_container_width=True)
         with col6:
             st.markdown("<br><br><br><br>", unsafe_allow_html=True)
             if st.button("📐 Masuk ke Matematika"):

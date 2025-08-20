@@ -2,7 +2,7 @@ import streamlit as st
 import sympy as sp
 
 def show():
-    st.set_page_config(page_title="Halaman Matematika", layout="wide", page_icon="C:assets\\image\\RLX_Favicon.png")
+    st.set_page_config(page_title="Halaman Matematika", layout="wide", page_icon="assets\image\RLX_Favicon.png")
     
     #Opening halaman ReLearn Math
     st.markdown("""
