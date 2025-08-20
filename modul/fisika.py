@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 def show():
-    st.set_page_config(page_title="Halaman Fisika", layout="wide", page_icon="assets\image\RLX_Favicon.png")
+    st.set_page_config(page_title="Halaman Fisika", layout="wide", page_icon="assets/image/RLX_Favicon.png")
     
     satuan_panjang = {
     'km': 1000,
@@ -184,7 +184,7 @@ def show():
                             Gunakan tangga satuan untuk mengubah satuan panjang, massa, atau waktu. Berikut gambar tangga satuan :
                         </div>
             """, unsafe_allow_html=True)
-            st.image("assets\image\Tangga_besaran.png", width=300)
+            st.image("assets/image/Tangga_besaran.png", width=300)
             st.markdown("""
                         <div style='
                             background-color: #fff4e5;
